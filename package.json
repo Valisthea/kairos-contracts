@@ -1,0 +1,15 @@
+{
+  "name": "kairos-contracts",
+  "version": "1.0.0",
+  "description": "Kairos Analytics — Smart contracts (Registry)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:bsc-testnet": "hardhat run scripts/deploy-bsc-testnet.js --network bscTestnet",
+    "deploy:base": "hardhat run scripts/deploy-bsc-testnet.js --network base"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "dotenv": "^16.4.0",
+    "hardhat": "^2.22.0"
+  }
+}
